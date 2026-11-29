@@ -6,12 +6,15 @@ I'm an AI product engineer based in Antalya. I build software products end to en
 
 <!-- selected-work:start -->
 <p>
+<a href="https://github.com/ozenyunus35/nova-doner-kofte-case-study"><img src="https://github.com/ozenyunus35/ozenyunus35/raw/3fcfcf21ef1a1c6c7ae46f820ec3cd3de05130e2/assets/product-nova.svg" width="49%" alt="NOVA Döner &amp; Köfte, Website, QR menu &amp; admin"></a>
 <a href="https://github.com/ozenyunus35/bisevk-case-study"><img src="https://github.com/ozenyunus35/ozenyunus35/raw/6dea98028bad0be2faa8cee4023b30e954043c95/assets/product-bisevk.svg" width="49%" alt="Bi-Sevk, Logistics marketplace"></a>
+</p>
+<p>
+<a href="https://github.com/ozenyunus35/tavuk-da-tavuk-case-study"><img src="https://github.com/ozenyunus35/ozenyunus35/raw/6dea98028bad0be2faa8cee4023b30e954043c95/assets/product-tavuk.svg" width="49%" alt="Tavuk da Tavuk, Website &amp; QR menu"></a>
 <img src="https://github.com/ozenyunus35/ozenyunus35/raw/6dea98028bad0be2faa8cee4023b30e954043c95/assets/product-fmd.svg" width="49%" alt="FMD Education Portal, Education management panel">
 </p>
 <p>
 <img src="https://github.com/ozenyunus35/ozenyunus35/raw/6dea98028bad0be2faa8cee4023b30e954043c95/assets/product-eyfel.svg" width="49%" alt="Eyfel Kurye, Restaurant &amp; courier operations">
-<a href="https://github.com/ozenyunus35/tavuk-da-tavuk-case-study"><img src="https://github.com/ozenyunus35/ozenyunus35/raw/6dea98028bad0be2faa8cee4023b30e954043c95/assets/product-tavuk.svg" width="49%" alt="Tavuk da Tavuk, Website &amp; QR menu"></a>
 </p>
 <!-- selected-work:end -->
 
