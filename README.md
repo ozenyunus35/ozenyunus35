@@ -1,17 +1,16 @@
-<img src="https://github.com/ozenyunus35/ozenyunus35/raw/c13f47849bdb4e60aac354217fefcc0dd39cd3dd/assets/hero.svg" width="100%" alt="Yunus Ozen, AI product engineer: AI, product and engineering">
+<img src="https://github.com/ozenyunus35/ozenyunus35/raw/c13f47849bdb4e60aac354217fefcc0dd39cd3dd/assets/hero.svg" width="100%" alt="Yunus Ozen, software engineer: AI, product and engineering">
 
-I'm an AI product engineer based in İzmir, Türkiye. I build software products end to end: I shape what a product should do, lead the team that builds it and write the code, with AI in every step. I'm finishing my Software Engineering degree at Fırat University. [Portfolio](https://ozenyunus35.github.io/yunus-ozen-portfolio/) · [LinkedIn](https://www.linkedin.com/in/yunus-ozen/)
+I'm a software engineer based in İzmir, Türkiye. I build software products end to end: I shape what a product should do, lead the team that builds it and write the code. I'm finishing my Software Engineering degree at Fırat University. [Portfolio](https://ozenyunus35.github.io/yunus-ozen-portfolio/) · [LinkedIn](https://www.linkedin.com/in/yunus-ozen/)
 
 ### Selected work
 
 <!-- selected-work:start -->
 <p>
-<a href="https://github.com/ozenyunus35/bisevk-case-study"><img src="https://github.com/ozenyunus35/ozenyunus35/raw/c13f47849bdb4e60aac354217fefcc0dd39cd3dd/assets/product-bisevk.svg" width="49%" alt="Bi-Sevk, Logistics marketplace"></a>
-<img src="https://github.com/ozenyunus35/ozenyunus35/raw/c13f47849bdb4e60aac354217fefcc0dd39cd3dd/assets/product-fmd.svg" width="49%" alt="FMD Education Portal, Education management panel">
+<a href="https://github.com/ozenyunus35/bisevk-case-study"><img src="assets/product-bisevk.svg" width="49%" alt="Bi-Sevk, Logistics marketplace"></a>
+<a href="https://github.com/ozenyunus35/nova-doner-kofte-case-study"><img src="assets/product-nova.svg" width="49%" alt="NOVA Döner &amp; Köfte, Website, QR menu &amp; admin"></a>
 </p>
 <p>
-<img src="https://github.com/ozenyunus35/ozenyunus35/raw/c13f47849bdb4e60aac354217fefcc0dd39cd3dd/assets/product-eyfel.svg" width="49%" alt="Eyfel Kurye, Restaurant &amp; courier operations">
-<a href="https://github.com/ozenyunus35/tavuk-da-tavuk-case-study"><img src="https://github.com/ozenyunus35/ozenyunus35/raw/c13f47849bdb4e60aac354217fefcc0dd39cd3dd/assets/product-tavuk.svg" width="49%" alt="Tavuk da Tavuk, Website &amp; QR menu"></a>
+<a href="https://github.com/ozenyunus35/tavuk-da-tavuk-case-study"><img src="assets/product-tavuk.svg" width="49%" alt="Tavuk da Tavuk, Website &amp; QR menu"></a>
 </p>
 <!-- selected-work:end -->
 
@@ -36,7 +35,7 @@ Products I built end to end. Each one runs in the browser with synthetic data an
 
 <a href="https://github.com/ozenyunus35/WINK-TO-THE-FUTURE-INNOSOFT"><img src="https://github.com/ozenyunus35/ozenyunus35/raw/c13f47849bdb4e60aac354217fefcc0dd39cd3dd/assets/award.svg" width="100%" alt="NASA International Space Apps Challenge 2022: 1st place, Elazığ"></a>
 
-With team Innosoft I took 1st place in Elazığ at the 2022 NASA International Space Apps Challenge, with *Wink to the Future*, a Flutter app built in 48 hours. [Repository](https://github.com/ozenyunus35/WINK-TO-THE-FUTURE-INNOSOFT) · [Demo](https://youtu.be/xPwoLuFRq8w)
+I founded and led team Innosoft; we took 1st place in Elazığ at the 2022 NASA International Space Apps Challenge, with *Wink to the Future*, a Flutter app built in 48 hours. [Repository](https://github.com/ozenyunus35/WINK-TO-THE-FUTURE-INNOSOFT) · [Demo](https://youtu.be/xPwoLuFRq8w)
 
 ### Toolbox
 

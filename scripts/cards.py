@@ -31,8 +31,8 @@ MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace"
 # ---------------------------------------------------------------- content
 
 NAME = "Yunus Ozen"
-POSITIONING = "AI Product Engineer"
-TAGLINE = ("I build AI-powered software products end to end,", "from the idea to production.")
+POSITIONING = "Software Engineer"
+TAGLINE = ("I build software products end to end,", "from the idea to production.")
 LOCATION = "İzmir, Türkiye"
 PILLARS = [
     ("spark", "AI", "LLM apps · agents · automation"),
