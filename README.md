@@ -6,11 +6,12 @@ I'm a software engineer based in İzmir, Türkiye. I build software products end
 
 <!-- selected-work:start -->
 <p>
-<a href="https://github.com/ozenyunus35/bisevk-case-study"><img src="https://github.com/ozenyunus35/ozenyunus35/raw/27babf82ec651bac33329bc4a7bd762a5fae1c91/assets/product-bisevk.svg" width="49%" alt="Bi-Sevk, Logistics marketplace"></a>
-<a href="https://github.com/ozenyunus35/nova-doner-kofte-case-study"><img src="https://github.com/ozenyunus35/ozenyunus35/raw/27babf82ec651bac33329bc4a7bd762a5fae1c91/assets/product-nova.svg" width="49%" alt="NOVA Döner &amp; Köfte, Website, QR menu &amp; admin"></a>
+<a href="https://github.com/ozenyunus35/bisevk-case-study"><img src="assets/product-bisevk.svg" width="49%" alt="Bi-Sevk, Logistics marketplace"></a>
+<img src="assets/product-fmd.svg" width="49%" alt="FMD Education Portal, Education management panel">
 </p>
 <p>
-<a href="https://github.com/ozenyunus35/tavuk-da-tavuk-case-study"><img src="https://github.com/ozenyunus35/ozenyunus35/raw/27babf82ec651bac33329bc4a7bd762a5fae1c91/assets/product-tavuk.svg" width="49%" alt="Tavuk da Tavuk, Website &amp; QR menu"></a>
+<img src="assets/product-eyfel.svg" width="49%" alt="Eyfel Kurye, Restaurant &amp; courier operations">
+<a href="https://github.com/ozenyunus35/tavuk-da-tavuk-case-study"><img src="assets/product-tavuk.svg" width="49%" alt="Tavuk da Tavuk, Website &amp; QR menu"></a>
 </p>
 <!-- selected-work:end -->
 
