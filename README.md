@@ -20,6 +20,8 @@ I'm a software engineer based in İzmir, Türkiye. I build software products end
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
 | **3MOODS Coffee** | Website I designed and built for a specialty coffee roaster: a 3D coffee-bean hero, the coffee range, wholesale and private-label production, and contact | HTML, CSS, JavaScript, Three.js | [Site](https://ozenyunus35.github.io/3moods-coffee/) · [Code](https://github.com/ozenyunus35/3moods-coffee) |
+| **NOVA Döner & Köfte** | Website, QR menu and admin panel for a restaurant in Elazığ; the owner edits prices, products and photos without a developer. In daily use | Next.js, Supabase, Vercel | [Site](https://www.novadonerkofte.com) · [Case study](https://github.com/ozenyunus35/nova-doner-kofte-case-study) |
+| **Tavuk da Tavuk** | Corporate website and QR menu for a restaurant in Elazığ, mobile first. In daily use | Next.js, Supabase | [Site](https://www.tavukdatavukelazig.com) · [Case study](https://github.com/ozenyunus35/tavuk-da-tavuk-case-study) |
 
 ### Live demos
 
