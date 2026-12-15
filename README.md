@@ -21,7 +21,7 @@ Products I built end to end. Each one runs in the browser with synthetic data an
 
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
-| **Telve** | Coffee e-commerce store with filters, cart and checkout, a wholesale quote form and an admin panel for orders, products, campaigns and site content | HTML, CSS, JavaScript | [Demo](https://ozenyunus35.github.io/yunus-ozen-portfolio/demos/telve-kahve/) · [Code](https://github.com/ozenyunus35/yunus-ozen-portfolio/tree/main/public/demos/telve-kahve) |
+| **3MOODS Coffee** | Client website for a specialty coffee roaster: a 3D coffee-bean hero, the coffee range, wholesale and private-label production, and contact | HTML, CSS, JavaScript, Three.js | [Site](https://ozenyunus35.github.io/3moods-coffee/) · [Code](https://github.com/ozenyunus35/3moods-coffee) |
 | **Folio** | Double-entry bookkeeping in the browser: journal, ledger, statements, invoices, VAT, currency revaluation and year-end close, in the international or Turkish chart of accounts | Next.js | [Demo](https://ozenyunus35.github.io/double-entry-ledger/) · [Code](https://github.com/ozenyunus35/double-entry-ledger) |
 | **Quarry** | Ask a database in English or Turkish and get readable SQL, charts and checks: its own text-to-SQL engine with SQLite in the browser | Next.js | [Demo](https://ozenyunus35.github.io/sql-copilot/) · [Code](https://github.com/ozenyunus35/sql-copilot) |
 | **Tally** | Reads invoices, receipts and bank statements in the browser: OCR, VAT and balance checks, payment matching, Excel export | TypeScript | [Demo](https://ozenyunus35.github.io/invoice-extractor/) · [Code](https://github.com/ozenyunus35/invoice-extractor) |
